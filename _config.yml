@@ -1,0 +1,9 @@
+title: myzhgjb 技术博客
+description: 每日 Agent 项目实战与源码解析
+author: myzhgjb
+markdown: kramdown
+permalink: /:categories/:year-:month-:day-:title.html
+exclude:
+  - .work
+  - README.md
+  - vendor
